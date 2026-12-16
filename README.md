@@ -1,98 +1,74 @@
 <div align="center">
 
-<img src="./assets/lilax-header.png" width="100%" alt="LILAX — Developer • Creator • Tech Enthusiast">
+<img src="./assets/lilax-animated-background.gif" width="100%" alt="LILAX animated violet and electric-blue cyberpunk background">
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=B78CFF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+CROSSLOX;Building+ideas+into+reality;Developer+%7C+Creator+%7C+Tech+Enthusiast;Think.+Build.+Innovate." alt="Animated LILAX introduction">
+# `LILAX` 
 
-<br><br>
+### Developer · Builder · Tech Explorer
 
-<a href="https://github.com/noname404-code3">
-  <img src="https://komarev.com/ghpvc/?username=noname404-code3&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views">
-</a>
-<a href="https://github.com/noname404-code3?tab=followers">
-  <img src="https://img.shields.io/github/followers/noname404-code3?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563EB" alt="Followers">
-</a>
-<a href="https://github.com/noname404-code3?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Building+useful+things+with+code;Python+%7C+Rust+%7C+Web+Technology;Clean+interfaces.+Practical+tools.;Think.+Build.+Improve." alt="Animated introduction">
+
+<br>
+
+<a href="https://github.com/noname404-code3"><img src="https://img.shields.io/badge/GitHub-noname404--code3-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
+<a href="https://github.com/noname404-code3?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-7C3AED?style=for-the-badge&logo=github" alt="Explore repositories"></a>
+<a href="https://github.com/noname404-code3?tab=followers"><img src="https://img.shields.io/github/followers/noname404-code3?style=for-the-badge&logo=github&label=Followers&color=2563EB" alt="GitHub followers"></a>
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="28%" align="center" valign="middle">
-  <img src="./assets/lilax-avatar.png" width="190" alt="LILAX logo">
-</td>
-<td width="72%" valign="middle">
+## About
 
-## Hi there 👋, I'm CROSSLOX
+<img align="right" src="./assets/lilax-avatar.png" width="150" alt="LILAX logo">
 
-A developer, creator, and technology enthusiast passionate about building useful tools, modern applications, and exploring new technologies.
+I'm **LILAX** — a developer and technology enthusiast who enjoys turning ideas into practical software, useful tools, and clean user experiences.
 
-<p>
-  <img src="https://img.shields.io/badge/Developer-17152B?style=for-the-badge&logo=code&logoColor=C084FC">
-  <img src="https://img.shields.io/badge/Open%20Source-17152B?style=for-the-badge&logo=github&logoColor=C084FC">
-  <img src="https://img.shields.io/badge/Cloud%20%26%20DevOps-17152B?style=for-the-badge&logo=icloud&logoColor=38BDF8">
-  <img src="https://img.shields.io/badge/Tech%20Explorer-17152B?style=for-the-badge&logo=rocket&logoColor=38BDF8">
-</p>
+- Building and experimenting with desktop and web projects.
+- Exploring Python, Rust, automation, and system tools.
+- Interested in performance, usability, and thoughtful design.
+- Always learning, refining, and shipping new ideas.
 
-</td>
-</tr>
-</table>
+<br>
 
-## `> About_me`
-
-- 💻 Interested in software development and desktop applications
-- ☁️ Exploring cloud tools, automation, and system optimization
-- 🎨 Enjoy building clean interfaces and polished user experiences
-- 🚀 Always learning, experimenting, and creating
-
-## `> Tech_stack`
+## Tech & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,rust,html,css,js,git,github,vscode,windows&theme=dark" alt="Technology stack">
+<img src="https://skillicons.dev/icons?i=python,rust,html,css,js,git,github,vscode,windows&theme=dark" alt="Python, Rust, HTML, CSS, JavaScript, Git, GitHub, VS Code and Windows">
 
 </div>
 
----
-
-## `> Github_dashboard`
+## GitHub at a glance
 
 <div align="center">
 
 <a href="https://github.com/noname404-code3">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=noname404-code3&show_icons=true&hide_border=true&rank_icon=github&bg_color=080B18&title_color=C084FC&text_color=E5E7EB&icon_color=38BDF8" alt="LILAX GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=noname404-code3&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3&icon_color=38BDF8" alt="GitHub contribution and repository statistics">
 </a>
 <a href="https://github.com/noname404-code3">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noname404-code3&layout=compact&hide_border=true&bg_color=080B18&title_color=C084FC&text_color=E5E7EB" alt="Most used languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noname404-code3&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3&langs_count=6" alt="Most used programming languages">
 </a>
 
-<br><br>
+<br>
 
 <a href="https://github.com/noname404-code3">
-  <img width="75%" src="https://streak-stats.demolab.com?user=noname404-code3&hide_border=true&background=080B18&ring=A855F7&fire=38BDF8&currStreakLabel=C084FC&sideLabels=E5E7EB&dates=94A3B8" alt="GitHub contribution streak">
+  <img width="65%" src="https://streak-stats.demolab.com?user=noname404-code3&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=E6EDF3&dates=94A3B8" alt="GitHub contribution streak">
 </a>
 
 </div>
 
----
-
-## `> Contribution_activity`
+## Contribution activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=noname404-code3&bg_color=080B18&color=C4B5FD&line=38BDF8&point=D8B4FE&area=true&hide_border=true" width="100%" alt="Contribution activity graph">
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/noname404-code3/noname404-code3/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation">
+<img src="https://raw.githubusercontent.com/noname404-code3/noname404-code3/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake">
 
 </div>
+
+> The contribution animation is generated automatically by the GitHub Actions workflow in `.github/workflows/contribution-snake.yml`. Run it once manually from the **Actions** tab after uploading the files.
 
 ---
 
@@ -100,6 +76,8 @@ A developer, creator, and technology enthusiast passionate about building useful
 
 ### THINK DIFFERENT · CODE BETTER · BUILD BEYOND
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:06B6D4&height=120&section=footer" width="100%" alt="Neon purple and electric blue footer">
+<a href="https://github.com/noname404-code3?tab=repositories">Explore my repositories →</a>
+
+<sub>Designed with LILAX · Built with curiosity</sub>
 
 </div>

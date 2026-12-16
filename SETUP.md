@@ -1,9 +1,17 @@
-# LILAX GitHub profile — clean README
+# LILAX GitHub profile README
 
-1. Replace the `README.md` in your `noname404-code3` profile repository with this file.
-2. Upload the `assets` folder, preserving both image filenames and paths.
-3. Upload `.github/workflows/snake.yml` if included in this package.
-4. Run the snake workflow once from the repository's Actions tab.
-5. The featured-project cards and their explanatory note have been removed. The unrelated recommendation text, test links, and stray `&#x20;` entity are not included.
+## Install
 
-Note: the stats and activity-graph images still use external services. If those services are unavailable or rate-limited, their images may temporarily fail to load.
+1. Open the repository named `noname404-code3` on GitHub. This must be a **public** repository with the same name as your GitHub username for GitHub to show the README on your profile.
+2. Replace the repository's root `README.md` with the one in this package.
+3. Upload the complete `assets/` folder and keep the filenames unchanged. The animated banner and logo are loaded from these local files.
+4. Upload `.github/workflows/contribution-snake.yml`.
+5. Open the repository's **Actions** tab, select **Generate contribution snake**, and click **Run workflow**.
+6. After the first successful run, the workflow creates/updates the `output` branch. The contribution snake will then appear in the README.
+
+## Notes
+
+- The animated banner is stored locally in `assets/lilax-animated-background.gif`, so it does not depend on a third-party image host.
+- The typing animation, skill icons, stats cards, streak card, and follower badge use external services. If one of those services is temporarily rate-limited or unavailable, the rest of the profile still renders.
+- GitHub profile READMEs support Markdown, images, and GIFs, but do not support custom page CSS or JavaScript. The animated GIF is used for the moving background effect.
+- No repository changes are pushed automatically by this package. Upload the files to GitHub to publish them.
